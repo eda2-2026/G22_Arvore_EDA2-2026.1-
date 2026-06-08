@@ -1,0 +1,1 @@
+# Arquivo de dados para empréstimos (um por linha). Formato sugerido: id|usuario_id|livro_id|data_inicio|data_fim
